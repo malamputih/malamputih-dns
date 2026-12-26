@@ -1,5 +1,5 @@
 # MalamPutih DNS — Final Merged Blocklist
-# Dibuat: 2026-12-25 04:55:30 UTC
+# Dibuat: 2026-12-26 04:53:31 UTC
 
 agen.bet
 agen.casino
